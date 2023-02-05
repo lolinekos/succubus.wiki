@@ -1,1 +1,2 @@
-Welcome to the succubus wiki!
+# Welcome to the Succubus CNC Wiki!
+Here you can find information regarding succubus as well as some features that may not be documented on the CNC itself for various reasons. Most features will not be documented here for the time being for redundancy. The bulk of the features at this moment are ones that are commonly inquired for, or hard for some to understand. If you have any thing you would like to add get in contact with me and I'll try to add it here.
